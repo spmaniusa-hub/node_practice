@@ -1,6 +1,12 @@
+/* ============================= */
+/* COMMON STYLING */
+/* ============================= */
+
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    margin: 20px;
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background-color: #f4f4f4;
+    color: #333;
 }
 
 h1 {
@@ -9,53 +15,167 @@ h1 {
 }
 
 h2 {
-    margin-top: 30px;
-    color: #555;
+    color: #2563eb;
 }
 
+
+/* ============================= */
+/* STUDENT MANAGEMENT PAGE */
+/* ============================= */
+
 form {
+    background-color: white;
+    padding: 20px;
     margin-bottom: 20px;
-    padding: 15px;
-    background: #f9f9f9;
     border-radius: 8px;
 }
 
 input {
-    width: 95%;
-    padding: 8px;
-    margin: 5px 0;
-    border-radius: 4px;
-    border: 1px solid #ddd;
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
 }
 
 button {
     padding: 10px 15px;
-    background-color: #28a745;
+    background-color: #2563eb;
     color: white;
     border: none;
-    border-radius: 4px;
+    border-radius: 5px;
     cursor: pointer;
-    margin: 5px 0;
 }
 
 button:hover {
-    background-color: #218838;
+    background-color: #1d4ed8;
 }
 
 table {
     width: 100%;
+    background-color: white;
     border-collapse: collapse;
     margin-top: 20px;
 }
 
-th, td {
-    padding: 12px;
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
     text-align: left;
-    border-bottom: 1px solid #ddd;
-    border: 1px solid #ddd;
 }
 
 th {
-    background-color: #f2f2f2;
-    color: #333;
+    background-color: #ddd;
+}
+
+
+/* ============================= */
+/* AUTHENTICATION PAGE */
+/* ============================= */
+
+.auth-page {
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+.auth-container {
+    max-width: 450px;
+    margin: 30px auto;
+}
+
+.auth-container h1 {
+    color: #1e3a8a;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.auth-subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.auth-card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.auth-card h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.auth-form {
+    padding: 0;
+    margin: 0;
+    background: transparent;
+}
+
+.auth-form input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 12px 0;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.auth-form input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.auth-form button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.auth-divider {
+    border: none;
+    border-top: 1px solid #dbeafe;
+    margin: 25px 0;
+}
+
+.auth-footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+
+/* ============================= */
+/* MOBILE RESPONSIVE DESIGN */
+/* ============================= */
+
+@media (max-width: 600px) {
+
+    .auth-page {
+        padding: 20px 12px;
+    }
+
+    .auth-container {
+        margin: 15px auto;
+    }
+
+    .auth-card {
+        padding: 18px;
+    }
+
+    .auth-container h1 {
+        font-size: 26px;
+    }
+
 }

@@ -2,7 +2,9 @@
 const studentForm = document.getElementById("studentForm");
 const studentList = document.getElementById("studentList");
 const refreshButton = document.getElementById("refreshButton");
+const logoutButton = document.getElementById("logoutButton");
 const API_URL = "http://localhost:3000/api/students";
+const AUTH_API_URL = "http://localhost:3000/api";
 // Function to display students
 async function loadStudents() {
 
@@ -134,7 +136,7 @@ studentList.addEventListener("click", async function (event) {
 
         try {
 
-            const response = await fetch(`$API_URL/${id}`, {
+            const response = await fetch(`${API_URL}/${id}`, {
                 method: "DELETE"
             });
 
@@ -218,6 +220,29 @@ studentList.addEventListener("click", async function (event) {
 
 // Refresh button
 refreshButton.addEventListener("click", loadStudents);
+
+// Logout button
+if (logoutButton) {
+    logoutButton.addEventListener("click", async function () {
+        try {
+            const response = await fetch(`${AUTH_API_URL}/logout`, {
+                method: "POST",
+                credentials: "include"
+            });
+
+            const result = await response.json().catch(() => ({}));
+
+            if (!response.ok) {
+                throw new Error(result.message || "Unable to log out");
+            }
+
+            alert(result.message || "Logged out successfully!");
+            window.location.href = "auth.html";
+        } catch (error) {
+            alert(error.message || "Unable to log out");
+        }
+    });
+}
 
 // Load students when webpage opens
 loadStudents();

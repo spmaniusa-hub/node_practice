@@ -24,6 +24,18 @@ const insertStudent = db.prepare(`
     VALUES (?, ?, ?, ?)
 `);
 
+// Create Users table
+db.exec(`
+    CREATE TABLE IF NOT EXISTS users (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        name VARCHAR(100) NOT NULL,
+        email VARCHAR(150) NOT NULL,
+        password_hash VARCHAR(255) NOT NULL
+    );
+`);
+
+console.log('User Table is Ready!')
+
 insertStudent.run(1, "Alice", "Python", "alice@example.com");
 insertStudent.run(2, "John", "JavaScript", "john@example.com");
 insertStudent.run(3, "Bob", "Java", "bob@example.com");

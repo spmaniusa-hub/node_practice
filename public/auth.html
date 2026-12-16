@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Student Portal</h1>
+
+    <section>
+        <h2>Create Account</h2>
+
+        <form id="registerForm">
+
+            <input type="text" id="registerName" placeholder="Enter name" required>
+
+            <input type="email" id="registerEmail" placeholder="Enter email" required>
+
+            <input type="password" id="registerPassword" placeholder="Create password (8+ characters)" minlength="8"
+                required>
+
+            <button type="submit">Register</button>
+
+        </form>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Login</h2>
+
+        <form id="loginForm">
+
+            <input type="email" id="loginEmail" placeholder="Enter email" required>
+
+            <input type="password" id="loginPassword" placeholder="Enter password" required>
+
+            <button type="submit">Login</button>
+
+        </form>
+    </section>
+
+    <script src="auth.js"></script>
+
+</body>
+
+</html>
